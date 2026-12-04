@@ -30,6 +30,8 @@ Automate your computer with intelligent timers, schedules and system monitoring.
 </p>
 
 <p align="center">
+  <a href="https://idyllesoft.github.io/Smart-Auto-Shutdown-Scheduler-for-Windows/">🌐 Visit the website</a>
+  &nbsp;•&nbsp;
   <a href="https://ozyvra-auto-shutdown.ozyvra-apps.workers.dev/privacy">🔒 Privacy policy</a>
   &nbsp;•&nbsp;
   <a href="mailto:OzyvraApps@outlook.com">✉ Contact support</a>
@@ -419,6 +421,8 @@ Fully compatible.
 # ❤️ Support
 
 Use the in-app **Support Center** to send a message and follow replies, or contact us by email.
+
+🌐 <a href="https://idyllesoft.github.io/Smart-Auto-Shutdown-Scheduler-for-Windows/">Visit the website</a>
 
 ✉ <a href="mailto:OzyvraApps@outlook.com">OzyvraApps@outlook.com</a>
 

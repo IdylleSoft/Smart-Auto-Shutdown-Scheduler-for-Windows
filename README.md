@@ -1,6 +1,8 @@
 <div align="center">
 
-# [Smart Auto Shutdown & Scheduler](https://idyllesoft.github.io/Smart-Auto-Shutdown-Scheduler-for-Windows/)
+# [Auto Shutdown & Scheduler](https://apps.microsoft.com/detail/9P2ZQVH5JZXR)
+
+### By Ozyvra Apps · All Features Free
 
 ### Powerful Windows Automation for Smarter PC Management
 
@@ -11,7 +13,7 @@ Automate your computer with intelligent timers, schedules and system monitoring.
 <p align="center">
   🧠 <strong>Smart Automation</strong>&nbsp;&nbsp;&nbsp; ⏱ <strong>Intelligent Timers</strong>&nbsp;&nbsp;&nbsp; 📅 <strong>Advanced Scheduling</strong>
   <br><br>
-  🌍 <strong>12 Languages</strong>&nbsp;&nbsp;&nbsp; 🔒 <strong>Privacy First</strong>&nbsp;&nbsp;&nbsp; ⚡ <strong>Microsoft Store</strong>
+  🌍 <strong>16 Interface Languages</strong>&nbsp;&nbsp;&nbsp; ✨ <strong>No Paid Upgrade</strong>&nbsp;&nbsp;&nbsp; ⚡ <strong>Microsoft Store</strong>
 </p>
 
 <br>
@@ -20,26 +22,26 @@ Automate your computer with intelligent timers, schedules and system monitoring.
 
 </div>
 <p align="center">
-  <a href="https://apps.microsoft.com/detail/9N622WG5KQGD">
-    <img src="https://img.shields.io/badge/GET%20FREE%20VERSION-MICROSOFT%20STORE-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Get the free version from Microsoft Store">
+  <a href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR">
+    <img src="https://img.shields.io/badge/GET%20THE%20APP-MICROSOFT%20STORE-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Get Auto Shutdown &amp; Scheduler from Microsoft Store">
   </a>
   <br>
-  <sub>Free edition · Optional Pro upgrade available inside Microsoft Store</sub>
+  <sub>Free download · All automation features included · No in-app purchases</sub>
 </p>
 
 <p align="center">
-  <a href="https://idyllesoft.github.io/Smart-Auto-Shutdown-Scheduler-for-Windows/">🌐 Visit the website</a>
+  <a href="https://ozyvra-auto-shutdown.ozyvra-apps.workers.dev/privacy">🔒 Privacy policy</a>
   &nbsp;•&nbsp;
-  <a href="mailto:idyllesoft@outlook.com">✉ Contact support</a>
+  <a href="mailto:OzyvraApps@outlook.com">✉ Contact support</a>
 </p>
 
 ---
 
 # 🚀 Overview
 
-Smart Auto Shutdown & Scheduler is an advanced Windows automation utility that helps you control your computer using intelligent timers, schedules, monitoring conditions and custom rules.
+Auto Shutdown & Scheduler by Ozyvra Apps is a Windows automation utility that helps you control your computer using timers, schedules, monitoring conditions and custom rules. All features are available for free, without a Pro purchase or a separate user account.
 
-Whether you want to automatically shut down your PC after downloads, restart it every night, lock it when you're away, or create advanced automation rules based on CPU usage, network activity or system idle time, Smart Auto Shutdown provides a clean and reliable solution.
+Whether you want to shut down your PC after a workload, restart it every night, lock it when you're away, or create rules based on CPU usage, network activity or system idle time, Auto Shutdown & Scheduler brings these controls together in one interface.
 
 Designed specifically for Windows 10 and Windows 11.
 
@@ -48,11 +50,11 @@ Designed specifically for Windows 10 and Windows 11.
 ## ✨ Highlights
 
 - 🧠 Smart Automation Engine
-- 🌍 Supports 12 Languages
+- 🌍 16 Interface Languages
 - 🌙 Dark Theme
-- ⚡ Lightweight & Fast
-- 🔒 Privacy Focused
-- 📦 Microsoft Store Ready
+- ✨ All Features Free — No Paid Upgrade
+- 🔒 Local Automation with Transparent Privacy Information
+- 📦 Available on Microsoft Store
 - 💻 Windows 10 & Windows 11
 - 🖥 Desktop Countdown Widget
 - 🔐 Password Protection & Pre-Action Warnings
@@ -87,7 +89,7 @@ Designed specifically for Windows 10 and Windows 11.
 ## 🧰 Productivity & Safety Tools
 
 - **Program Monitor** — run an action when a selected application closes.
-- **Custom Rule (Pro)** — combine compatible monitor conditions with AND / OR logic.
+- **Custom Rule** — combine compatible monitor conditions with AND / OR logic, included for free.
 - **Desktop Countdown Widget** — keep the remaining time and scheduled action visible while the app is minimized.
 - **Password Protection** — require a password before an active task can be stopped or cancelled.
 - **Pre-Action Warnings** — receive a final countdown and cancel an upcoming action when needed.
@@ -108,7 +110,7 @@ Optionally show a compact desktop widget in the top-right corner while an action
 
 # 🧠 Smart Automation
 
-Smart Auto Shutdown doesn't rely only on simple timers.
+Auto Shutdown & Scheduler doesn't rely only on simple timers.
 
 It can monitor your computer in real time and automatically perform actions when specific conditions are met.
 
@@ -122,10 +124,9 @@ Automatically perform actions when CPU usage reaches your chosen threshold.
 
 ### Example uses
 
-- Shut down your PC after a long rendering process finishes.
-- Turn off the computer when video encoding is complete.
+- Use sustained low CPU usage as a signal that a rendering or encoding workload may have finished.
 - Save electricity after heavy workloads.
-- Automatically restart a server after CPU usage remains low for a period of time.
+- Run an action after CPU usage remains below your chosen threshold for a selected period.
 
 ---
 
@@ -135,10 +136,10 @@ Monitor read/write activity on your storage devices.
 
 ### Example uses
 
-- Shut down after Windows finishes copying large files.
-- Wait until backups complete.
-- Detect when downloads or installations have finished.
-- Avoid interrupting SSD/HDD activity.
+- Use sustained low disk activity as a signal that a file-copy or backup workload may have finished.
+- Wait for disk activity to stay below your chosen threshold before taking an action.
+
+Activity thresholds do not prove that a download, installation, or backup has completed successfully. Choose a suitable waiting period and save your work before enabling a power action.
 
 ---
 
@@ -148,9 +149,7 @@ Watch network activity in real time or trigger an action when the internet conne
 
 ### Example uses
 
-- Shut down after Steam downloads finish.
-- Turn off the PC after large cloud uploads.
-- Wait until OneDrive synchronization completes.
+- Use low network traffic as a signal that downloads or cloud transfers may have finished.
 - Automatically sleep the computer when network traffic becomes idle.
 - Lock, sleep, or shut down the computer after its internet connection has remained unavailable for a chosen period.
 
@@ -188,7 +187,7 @@ Monitor battery percentage and charging status.
 
 - Hibernate when battery becomes critically low.
 - Shut down before battery is completely drained.
-- Prevent unexpected data loss.
+- Configure a power action at a chosen battery threshold; save important work beforehand.
 
 ---
 
@@ -198,10 +197,10 @@ Monitor a selected file or folder and trigger an action after no changes have be
 
 ### Example uses
 
-- Shut down after a backup file is created.
-- Wait until exported videos appear.
-- Detect completed downloads.
-- Trigger actions after log files are generated.
+- Wait for a selected backup or export location to stop changing.
+- Run an action after a selected download or log folder has remained stable.
+
+A stable file or folder is not a guarantee that the producing application has completed its work successfully.
 
 ---
 
@@ -217,13 +216,13 @@ Examples:
 
 ✔ Lock the computer when **battery drops below 20%**
 
-✔ Restart only when **downloads have finished AND disk activity has stopped**
+✔ Restart when **network traffic AND disk activity stay below your chosen thresholds**
 
 ✔ Hibernate when **no audio is playing AND system is idle**
 
 ✔ Execute actions only after **all selected conditions are satisfied**
 
-This allows Smart Auto Shutdown to automate real-world scenarios that simple timers cannot handle.
+This allows Auto Shutdown & Scheduler to combine conditions that a simple timer cannot check.
 
 ---
 
@@ -250,37 +249,40 @@ Designed with a modern interface focused on simplicity and productivity.
 Features include:
 
 - Dark Theme
-- Optimized 1280 × 720 Desktop Layout
 - System Tray Support
 - Desktop Countdown Widget
 - In-App Notifications and Pre-Action Warnings
-- Native Windows Experience
+- Windows Desktop Integration
 - Fast Navigation
 
 ---
 
 # 🔒 Privacy & Diagnostics
 
-Core automation runs locally on your PC and does not require an account. The app does not display advertisements or upload your personal files, passwords, monitored file paths, or program names.
+Timers, schedules, routines and monitoring rules run locally on your PC. No separate application account is required. The app does not routinely upload your documents, audio recordings, browsing history or a list of your installed programs.
 
-The app uses a Cloudflare Worker for a small set of support and product events:
+Some features use online services:
 
-- App-start and product/support events include the app version and a locally generated persistent pseudonymous identifier (for example, `SAS-XXXX-XXXX-XXXX-XXXX`) to distinguish events from the same Windows user profile. It is random, is not a hardware fingerprint, and contains no name, account, email, device name, IP address, file path, setting, or hardware identifier. Cloudflare D1 stores only that pseudonymous identifier, first/last-seen times, the latest version, and launch count for aggregate launch statistics.
-- Pro purchase-flow events, including whether a purchase attempt completed.
-- Feedback that you explicitly submit from the app.
-- Optional anonymous error reports, controlled from Settings.
+- **Basic usage records:** application openings send a persistent, randomly generated identifier beginning with `OZY-`, app and Windows versions, language information and an approximate country derived from the connection. Opening times and counts are recorded. The identifier may survive reinstallation; these records are pseudonymous, not completely anonymous.
+- **Support:** messages and optional screenshots you deliberately send, along with relevant troubleshooting information, are received by the support service. Please remove sensitive information before sending a screenshot.
+- **Optional error reporting:** enabled by default and switchable in Settings. Reports can contain technical details and nearby log entries. Sensitive-information filtering reduces risk but cannot guarantee that every sensitive detail is removed. Error reports are reviewed in the private management panel, **not sent to Telegram**.
+- **Rating interactions:** in-app scores and choices such as opening the Store, postponing or opening support may be recorded. Opening the Store is not proof that a public review was submitted.
+- **Live sky:** periodic updates provide an approximate active-device count and country distribution. Other users' identifiers are not displayed. No peak-user records or sky-activity Telegram notifications are maintained. If the service is unavailable, decorative stars or a previous sky view may be shown instead of a live count.
+- **Internet-disconnection monitoring:** when this feature or its preview is in use, small connection checks contact Google and Microsoft endpoints. They do not include your app identifier or monitoring settings. An uncertain result does not start the action countdown.
 
-These events are relayed to the developer's private Telegram notification channel. If the Worker is unavailable, timers, schedules, routines, and monitors continue to run locally; only the related notification cannot be delivered.
+Cloudflare hosts the online services. Private developer Telegram notifications are used for application openings, support activity and rating interactions. Basic usage registration is separate from the optional error-reporting setting. Records currently remain until manually removed; uninstalling the app does not automatically delete previously received records.
 
-For full details, see the <a href="https://idyllesoft.github.io/IdylleSoft-Privacy/Shutdown&amp;Scheduler_privacy-policy.html">Privacy Policy</a>.
+If the service cannot be reached, local timers and rules do not depend on it, but support, live-sky information and other online features may be delayed or unavailable.
+
+Read the full <a href="https://ozyvra-auto-shutdown.ozyvra-apps.workers.dev/privacy">Privacy Policy (English)</a> or <a href="https://ozyvra-auto-shutdown.ozyvra-apps.workers.dev/privacy?lang=tr">Gizlilik Politikası (Türkçe)</a> for details and deletion requests.
 
 ---
 
 # 🌍 Multi-Language Support
 
-Smart Auto Shutdown & Scheduler is designed for users worldwide.
+Auto Shutdown & Scheduler is designed for users worldwide.
 
-The application currently supports **12 languages**, allowing users to work comfortably in their native language.
+The application interface supports **16 languages**. These are in-app language choices; the Store package's declared language and the Store listing languages may differ.
 
 ### Supported Languages
 
@@ -308,34 +310,32 @@ The application currently supports **12 languages**, allowing users to work comf
 
 🇰🇷 Korean (한국어)
 
+🇮🇩 Indonesian
+
+🇻🇳 Vietnamese
+
+🇨🇿 Czech
+
+🌐 Arabic (العربية)
+
 > More languages may be added in future updates.
 
 ---
 
 # 📦 Installation
 
-## 🛍 Microsoft Store Edition & Pro
+## 🛍 Microsoft Store — All Features Included
 
-Smart Auto Shutdown & Scheduler is available as a free download from Microsoft Store. **Pro** is an optional in-app add-on that unlocks advanced automation tools.
+Auto Shutdown & Scheduler is published by **Ozyvra Apps** as a free application. Timers, schedules, routines, all supported monitors and custom rules are included. There is no paid Pro upgrade or in-app purchase.
 
-| Feature | Free | Pro |
-| --- | :---: | :---: |
-| Countdown timer and one-time scheduling | ✓ | ✓ |
-| CPU Monitor | ✓ | ✓ |
-| Routine scheduling | — | ✓ |
-| Inactivity, Audio, Network, Disk I/O, File/Folder, Program, and Battery monitors | — | ✓ |
-| Custom Rule (AND / OR conditions) | — | ✓ |
-| Desktop widget, system tray, password protection, and pre-action warnings | ✓ | ✓ |
-
-The recommended installation method is through <a href="https://apps.microsoft.com/detail/9N622WG5KQGD">Microsoft Store</a>.
+Install it from <a href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR">the Ozyvra Apps Microsoft Store page</a>. This is a separate product from the previous publisher's application; previous settings, support conversations and licenses are not automatically imported.
 
 Benefits include:
 
 - Automatic Updates
 - Secure Installation
-- Verified Application
 - Easy Reinstallation
-- Microsoft Trusted Distribution
+- Microsoft Store Distribution
 
 ---
 
@@ -343,8 +343,9 @@ Benefits include:
 
 Minimum
 
-- Windows 10
-- 64-bit Operating System
+- Windows 10 version 1809 (build 17763) or later, or Windows 11
+- x64 processor and 64-bit Windows
+- Microsoft Edge WebView2 Runtime
 
 Recommended
 
@@ -383,13 +384,13 @@ The app uses the Microsoft Edge **WebView2 Runtime**. Install or update the Ever
 
 ## Can the app work without Internet?
 
-Yes. Timers, schedules, routines, and monitors run locally. Internet access is used only for the optional support and product events described in the Privacy & Diagnostics section.
+Timers, schedules, routines and local monitoring rules run on your PC without our online service. Support, live-sky information and Store-related features need internet access. The internet-disconnection monitor checks actual internet availability. Basic usage registration also uses the connection when available; it is not controlled by the optional error-reporting setting.
 
 ---
 
 ## What information can be sent to the developer?
 
-The app may send app-start and purchase-flow events, feedback you submit, and optional anonymous error reports. These events include a local persistent pseudonymous identifier used only to correlate events from the same Windows user profile; they do not upload your personal files, passwords, monitored paths, program names, account, or hardware identifier. See the Privacy Policy for details.
+Basic usage records, live-sky presence updates, rating interactions, support messages you submit and optional error reports may be sent. These can be associated with your persistent OZY identifier and relevant system information. Screenshots or logs can contain information you choose to share or that diagnostic filtering does not remove. See the Privacy & Diagnostics section and the linked policy for details.
 
 ---
 
@@ -403,9 +404,7 @@ It can continue running from the system tray.
 
 ## Is it safe?
 
-Yes.
-
-The application is designed to work safely using Windows system APIs.
+The app uses Windows system APIs to carry out your configured actions. Save your work before enabling shutdown, restart or log-off actions, and review the warning and forced-shutdown settings. Monitoring thresholds cannot guarantee that another application has finished its work. No software can guarantee complete security or prevent all data loss.
 
 ---
 
@@ -419,11 +418,11 @@ Fully compatible.
 
 # ❤️ Support
 
-🌐 <a href="https://idyllesoft.github.io/Smart-Auto-Shutdown-Scheduler-for-Windows/">Visit the official website</a>
+Use the in-app **Support Center** to send a message and follow replies, or contact us by email.
 
-✉ <a href="mailto:idyllesoft@outlook.com">idyllesoft@outlook.com</a>
+✉ <a href="mailto:OzyvraApps@outlook.com">OzyvraApps@outlook.com</a>
 
-If you enjoy Smart Auto Shutdown & Scheduler, please consider:
+If you enjoy Auto Shutdown & Scheduler, please consider:
 
 ⭐ Rating it on Microsoft Store
 
@@ -433,4 +432,4 @@ If you enjoy Smart Auto Shutdown & Scheduler, please consider:
 
 ---
 
-*© 2026 Idylle Soft. All rights reserved. This repository is for showcase purposes only and does not contain source code.*
+*© 2026 Ozyvra Apps. All rights reserved. This repository is for showcase purposes only and does not contain the application source code.*

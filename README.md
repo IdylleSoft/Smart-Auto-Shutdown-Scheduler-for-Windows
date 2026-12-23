@@ -2,7 +2,7 @@
 
 # [Auto Shutdown & Scheduler](https://apps.microsoft.com/detail/9P2ZQVH5JZXR)
 
-### By Ozyvra Apps · All Features Free
+### By [Ozyvra Apps](https://github.com/OzyvraApps) · All Features Free
 
 ### Powerful Windows Automation for Smarter PC Management
 
@@ -13,7 +13,7 @@ Automate your computer with intelligent timers, schedules and system monitoring.
 <p align="center">
   🧠 <strong>Smart Automation</strong>&nbsp;&nbsp;&nbsp; ⏱ <strong>Intelligent Timers</strong>&nbsp;&nbsp;&nbsp; 📅 <strong>Advanced Scheduling</strong>
   <br><br>
-  🌍 <strong>16 Interface Languages</strong>&nbsp;&nbsp;&nbsp; ✨ <strong>No Paid Upgrade</strong>&nbsp;&nbsp;&nbsp; ⚡ <strong>Microsoft Store</strong>
+  🌍 <strong>Multilingual Interface</strong>&nbsp;&nbsp;&nbsp; ✨ <strong>No Paid Upgrade</strong>&nbsp;&nbsp;&nbsp; ⚡ <strong>Microsoft Store</strong>
 </p>
 
 <br>
@@ -30,7 +30,7 @@ Automate your computer with intelligent timers, schedules and system monitoring.
 </p>
 
 <p align="center">
-  <a href="https://idyllesoft.github.io/Smart-Auto-Shutdown-Scheduler-for-Windows/">🌐 Visit the website</a>
+  <a href="https://ozyvraapps.github.io/auto-shutdown-scheduler/">🌐 Visit the website</a>
   &nbsp;•&nbsp;
   <a href="https://ozyvra-auto-shutdown.ozyvra-apps.workers.dev/privacy">🔒 Privacy policy</a>
   &nbsp;•&nbsp;
@@ -52,7 +52,7 @@ Designed specifically for Windows 10 and Windows 11.
 ## ✨ Highlights
 
 - 🧠 Smart Automation Engine
-- 🌍 16 Interface Languages
+- 🌍 Multilingual Interface
 - 🌙 Dark Theme
 - ✨ All Features Free — No Paid Upgrade
 - 🔒 Local Automation with Transparent Privacy Information
@@ -284,7 +284,7 @@ Read the full <a href="https://ozyvra-auto-shutdown.ozyvra-apps.workers.dev/priv
 
 Auto Shutdown & Scheduler is designed for users worldwide.
 
-The application interface supports **16 languages**. These are in-app language choices; the Store package's declared language and the Store listing languages may differ.
+The application features a **multilingual interface**. These are in-app language choices; the Store package's declared language and the Store listing languages may differ.
 
 ### Supported Languages
 
@@ -316,6 +316,14 @@ The application interface supports **16 languages**. These are in-app language c
 
 🇻🇳 Vietnamese
 
+🇹🇭 Thai
+
+Traditional Chinese (繁體中文)
+
+🇲🇽 Spanish (Mexico)
+
+🇺🇦 Ukrainian
+
 🇨🇿 Czech
 
 🌐 Arabic (العربية)
@@ -330,7 +338,7 @@ The application interface supports **16 languages**. These are in-app language c
 
 Auto Shutdown & Scheduler is published by **Ozyvra Apps** as a free application. Timers, schedules, routines, all supported monitors and custom rules are included. There is no paid Pro upgrade or in-app purchase.
 
-Install it from <a href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR">the Ozyvra Apps Microsoft Store page</a>. This is a separate product from the previous publisher's application; previous settings, support conversations and licenses are not automatically imported.
+Install it from <a href="https://apps.microsoft.com/detail/9P2ZQVH5JZXR">the Ozyvra Apps Microsoft Store page</a>.
 
 Benefits include:
 
@@ -353,6 +361,23 @@ Recommended
 
 - Windows 11
 - 4 GB RAM or more
+
+---
+
+# 📚 Windows Automation Guides
+
+Explore practical tutorials on the official Ozyvra Apps website:
+
+- [How to set an automatic shutdown timer in Windows](https://ozyvraapps.github.io/auto-shutdown-scheduler/shutdown-timer-windows/)
+- [Schedule a PC shutdown at a specific time](https://ozyvraapps.github.io/auto-shutdown-scheduler/schedule-shutdown-windows/)
+- [Shut down your PC after downloads finish](https://ozyvraapps.github.io/auto-shutdown-scheduler/shutdown-after-downloads/)
+- [Automatically shut down Windows after inactivity](https://ozyvraapps.github.io/auto-shutdown-scheduler/auto-shutdown-after-inactivity/)
+- [Shut down Windows when the internet disconnects](https://ozyvraapps.github.io/auto-shutdown-scheduler/shutdown-when-internet-disconnects/)
+- [Shut down Windows when CPU usage is low](https://ozyvraapps.github.io/auto-shutdown-scheduler/shutdown-when-cpu-usage-is-low/)
+- [Build condition-based shutdown rules](https://ozyvraapps.github.io/auto-shutdown-scheduler/shutdown-pc-when-conditions-are-met/)
+- [Compare with Wise Auto Shutdown](https://ozyvraapps.github.io/auto-shutdown-scheduler/wise-auto-shutdown-alternative/)
+
+[Browse all Windows automation guides →](https://ozyvraapps.github.io/auto-shutdown-scheduler/guides/)
 
 ---
 
@@ -422,7 +447,7 @@ Fully compatible.
 
 Use the in-app **Support Center** to send a message and follow replies, or contact us by email.
 
-🌐 <a href="https://idyllesoft.github.io/Smart-Auto-Shutdown-Scheduler-for-Windows/">Visit the website</a>
+🌐 <a href="https://ozyvraapps.github.io/auto-shutdown-scheduler/">Visit the website</a>
 
 ✉ <a href="mailto:OzyvraApps@outlook.com">OzyvraApps@outlook.com</a>
 
